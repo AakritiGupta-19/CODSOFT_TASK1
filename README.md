@@ -6,7 +6,7 @@ This portfolio showcases my skills, projects, certifications, academic backgroun
 
 ## 🔗 Live Portfolio
 
-👉 [Visit My Live Portfolio](https://aakritigupta-19.github.io/my-portfolio/)
+👉 [Visit My Live Portfolio]http://127.0.0.1:3006/e%3A/My%20Portfolio2/index.html
 
 ---
 
